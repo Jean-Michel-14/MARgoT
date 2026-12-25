@@ -27,6 +27,34 @@
     "notes": ""
   },
   {
+    "id": "1798216026473-tsyz3n",
+    "date": "2026-12-25",
+    "departure": "Maison",
+    "arrival": "Saint Julien les Rosiers",
+    "distance": 7,
+    "duration": 0,
+    "roundTrip": false,
+    "countedDistance": 7,
+    "moment": [
+      "Jour"
+    ],
+    "meteo": [
+      "Normale"
+    ],
+    "route": [
+      "Départementale",
+      "Ville"
+    ],
+    "trafic": [
+      "Faible"
+    ],
+    "manoeuvres": [
+      "Marche arrière",
+      "Arrêt de précision"
+    ],
+    "notes": ""
+  },
+  {
     "id": "1795338992639-o7qi3i",
     "date": "2026-11-22",
     "departure": "Saint julien les rosiers",
