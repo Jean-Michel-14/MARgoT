@@ -112,6 +112,35 @@
     "notes": ""
   },
   {
+    "id": "1798802317597-ah7ouz",
+    "date": "2026-12-04",
+    "departure": "martigue",
+    "arrival": "la couronne",
+    "distance": 16,
+    "duration": 24,
+    "roundTrip": true,
+    "countedDistance": 32,
+    "moment": [
+      "Jour"
+    ],
+    "meteo": [
+      "Normale"
+    ],
+    "route": [
+      "Nationale",
+      "Route pour automobile",
+      "Ville"
+    ],
+    "trafic": [
+      "Faible"
+    ],
+    "manoeuvres": [
+      "Marche arrière",
+      "Demi-tour"
+    ],
+    "notes": ""
+  },
+  {
     "id": "1795338992639-o7qi3i",
     "date": "2026-11-22",
     "departure": "Saint julien les rosiers",
